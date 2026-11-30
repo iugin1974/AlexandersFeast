@@ -25,12 +25,13 @@ Voice =  \relative f' {
     \key d \major R1*4 \bar "||"
     }
 
-Text =  \lyricmode {\set ignoreMelismata = ##t Er
-    -- schal -- "le," gold -- nes Sai -- ten -- "spiel," mit lau -- tem
-    Ton und noch mit lau -- "ter'm" "Ton!" Brich die Ban -- de sei --
-    nes Schlum -- mers und "weck'" "ilm," "sttirm'" ihn auf mit schwe --
-    rem Don -- "ner!"
-    }
+Text = \lyricmode {
+  \set ignoreMelismata = ##t
+  Er -- schal -- "le," gold -- nes Sai -- ten -- "spiel," mit lau -- tem
+  Ton und noch mit lau -- "ter'm" "Ton!" Brich die Ban -- de sei --
+  nes Schlum -- mers und "weck'" "ihn," "stürm'" ihn auf mit schwe --
+  rem Don -- "ner!"
+}
 
 Violoncello =  \relative h, {
     h4 _\p r4 d4 r8 e8 | % 2

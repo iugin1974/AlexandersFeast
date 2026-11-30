@@ -33,12 +33,13 @@ Voice =  \relative a' {
     R2.*14 \bar "|."
     }
 
-Text =  \lyricmode {\set ignoreMelismata = ##t So
-    stinum -- te "vor," als "B?il" -- ge noch nicht at -- me -- "ten,"
-    der Or -- gel Mund noch "schwieg," der Grie -- che sei -- ner "Ffo'"
-    -- te "Ton," der Sai -- ten Chor zu Stolz und Wut und "Schrnerz,"
-    und san -- fter "Z?irt" -- lich -- "keit."
-    }
+Text = \lyricmode {
+  \set ignoreMelismata = ##t
+  So stimm -- te "vor," als "Bälge" noch nicht at -- me -- "ten,"
+  der Or -- gel Mund noch "schwieg," der Grie -- che sei -- ner "Flö" --
+  te "Ton," der Sai -- ten Chor zu Stolz und Wut und "Schmerz,"
+  und san -- fter "Zärt" -- lich -- "keit."
+}
 
 Violoncello =  \relative d {
     d4 _\f d,4 r4 | % 2

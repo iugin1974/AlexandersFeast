@@ -20,14 +20,15 @@ Voice =  \relative f {
     c4 r8 c8 f4 r4 \bar "|."
     }
 
-Text =  \lyricmode {\set ignoreMelismata = ##t Des
-    Bac -- chus Lob stinunt nun der sti -- Ee Ktinst -- ler "an," des Bc
-    -- "chus," e -- wicg schtin und e -- wig "jung." Der Freu -- den
-    Gott zieht aus im "Pomp." "Ttint," Tomp -- pe -- "ten!" Zim --
-    "beln," "kfingt!" Im schtin -- sten Pur -- pur gliiht sein la --
-    chend An -- ge -- "sicht." Schl -- mei -- "en," hal -- let "laut!"
-    "Er," "kommt," er "kommt."
-    }
+Text = \lyricmode {
+  \set ignoreMelismata = ##t
+  Des Bac -- chus Lob stimmt nun der sü -- ße Künst -- ler "an," des Bac
+  -- "chus," e -- wig schön und e -- wig "jung." Der Freu -- den
+  Gott zieht aus im "Pomp." "Tönt," Trom -- pe -- "ten!" Zim --
+  "beln," "klingt!" Im schön -- sten Pur -- pur glüht sein la --
+  chend An -- ge -- "sicht." Schal -- mei -- "en," hal -- let "laut!"
+  "Er," "kommt," er "kommt."
+}
 
 Violoncello =  \relative b, {
     b1 ~ | % 2

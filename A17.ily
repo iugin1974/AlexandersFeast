@@ -16,11 +16,12 @@ Voice =  \relative g' {
     f8 d8 d8 c8 g4 r4 \bar "|."
     }
 
-Text =  \lyricmode {\set ignoreMelismata = ##t Der
-    Mei -- ster Ei -- "chelt," weil er "sieht," daE "Lieb'" im Hin --
-    ter -- hal -- te "schl?ift." Ver -- wmd -- te Tti -- ne wek -- ken
-    "sie," denn Mit -- leid schmelzt zu "Lieb'" ein "Herz."
-    }
+Text = \lyricmode {
+  \set ignoreMelismata = ##t
+  Der Mei -- ster lä -- "chelt," weil er "sieht," daß "Lieb'" im Hin --
+  ter -- hal -- te "schläft." Ver -- wun -- der -- te Tö -- ne wek -- ken
+  "sie," denn Mit -- leid schmelzt zu "Lieb'" ein "Herz."
+}
 
 Violoncello =  \relative e {
     e1 | % 2

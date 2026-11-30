@@ -31,14 +31,15 @@ Voice =  \relative c'' {
     f1 \bar "|."
     }
 
-Text =  \lyricmode {\set ignoreMelismata = ##t Ra
-    -- "che," Ra -- che gib dei -- nem wak -- kern "Heer!" Blick "auf,"
-    wie die Schar den Ltisch -- brand er -- "hebt," wie sie winkt auf
-    Per -- se -- po -- lis "hin," wie sie winkt auf Per -- se -- po --
-    lis "hin," auf Ed -- scher Gtit -- ter stol -- ze Tem -- pel "hin!"
-    \skip1 \skip1 \skip1 \skip1 \skip1 \skip1 \skip1 \skip1 \skip1
-    \skip1 \skip1 \skip1 \skip1 \skip1 \skip1 \skip1 \skip1
-    }
+Text = \lyricmode {
+  \set ignoreMelismata = ##t
+  Ra -- "che," Ra -- che gib dei -- nem wak -- kern "Heer!" Blick "auf,"
+  wie die Schar den Lösch -- brand er -- "hebt," wie sie winkt auf
+  Per -- se -- po -- lis "hin," wie sie winkt auf Per -- se -- po --
+  lis "hin," auf Ed -- scher Göt -- ter stol -- ze Tem -- pel "hin!"
+  \skip1 \skip1 \skip1 \skip1 \skip1 \skip1 \skip1 \skip1 \skip1
+  \skip1 \skip1 \skip1 \skip1 \skip1 \skip1 \skip1 \skip1
+}
 
 Violoncello =  \relative b {
     b4. r32 es,32 d32 c32 b4. r32 c32 d32 es32 | % 2

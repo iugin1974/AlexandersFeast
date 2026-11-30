@@ -20,13 +20,14 @@ Voice =  \relative c'' {
     r8 b8 a8. b16 f4 r4 \bar "|."
     }
 
-Text =  \lyricmode {\set ignoreMelismata = ##t Ge
-    -- senkt clas Haupt sitzt trau -- rig da der "Held," be -- den --
-    ket mit ge -- rtihr -- ter Brust den Wech -- sel -- lauf des schnel
-    -- len "Glticks;" dann stieh -- let sich ein Seuf -- \skip1 zer
-    "fort," und "Z?thr'" auf "Z?ih" -- re "flieEt," und "Z?thr'" auf
-    "Z?ih" -- re "flieEt."
-    }
+Text = \lyricmode {
+  \set ignoreMelismata = ##t
+  Ge -- senkt das Haupt sitzt trau -- rig da der "Held," be -- den --
+  ket mit ge -- rühr -- ter Brust den Wech -- sel -- lauf des schnel --
+  len "Glücks;" dann stie -- let sich ein Seuf -- \skip1 zer
+  "fort," und "Thrän'" auf "Thrä" -- ne "fließt," und "Thrän'" auf
+  "Thrä" -- ne "fließt."
+}
 
 Violoncello =  \relative e {
     e1 ~ _\p | % 2

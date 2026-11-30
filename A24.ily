@@ -18,10 +18,11 @@ Voice =  \relative a' {
     e4 r4 r2 \bar "|."
     }
 
-Text =  \lyricmode {\set ignoreMelismata = ##t Sieh
-    "cla!" Der Don -- ner -- ton hat ihn auf -- ge -- "schreckt!" Er er
-    -- wacht als vom "Grab," und er staunt und startt um -- "her."
-    }
+Text = \lyricmode {
+  \set ignoreMelismata = ##t
+  Sieh "da!" Der Don -- ner -- ton hat ihn auf -- ge -- "schreckt!" Er er --
+  wacht als vom "Grab," und er staunt und starrt um -- "her."
+}
 
 Violoncello =  \relative d {
     d4 r4 r2 | % 2

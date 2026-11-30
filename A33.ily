@@ -16,11 +16,12 @@ Voice =  \relative f' {
     c4 r4 r2 \bar "|."
     }
 
-Text =  \lyricmode {\set ignoreMelismata = ##t Ti
-    -- mo -- the -- "us," ent -- "sag'" dem "Preis!" "Nein," bei -- de
-    teilt den "Krzmz!" Er riss den Men -- schen him -- mel -- "all," den
-    En -- gel sie her -- "ab."
-    }
+Text = \lyricmode {
+  \set ignoreMelismata = ##t
+  Ti -- mo -- the -- "us," ent -- "sag'" dem "Preis!" "Nein," bei -- de
+  teilt den "Kranz!" Er riss den Men -- schen him -- mel -- "an," den
+  En -- gel sie her -- "ab."
+}
 
 Violoncello =  \relative b, {
     b1 ~ | % 2

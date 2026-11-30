@@ -19,14 +19,15 @@ Voice =  \relative a' {
     d4 r16 f16 d16 c16 a4 r4 \bar "|."
     }
 
-Text =  \lyricmode {\set ignoreMelismata = ##t Sieg
-    -- pran -- gend ftiblt der Held das "Lied," ficht al -- le sei -- ne
-    Schlach -- ten "durch," be -- sie -- get drei -- mal sei -- nen
-    "Feind," "schl?igt" drei -- "mal," der er "schlug." Der "S?m" -- ger
-    "merkt," wie Stolz ihn "schwellt," die Wan -- ge "gltiht," das Au --
-    ge "strahlt;" "schnell," weil er "Erd'" und Him -- mel "pocht,"
-    "?in" -- der er und "z?ihmt" die "Wut."
-    }
+Text = \lyricmode {
+  \set ignoreMelismata = ##t
+  Sieg -- pran -- gend fühlt der Held das "Lied," ficht al -- le sei -- ne
+  Schlach -- ten "durch," be -- sie -- get drei -- mal sei -- nen
+  "Feind," "schlägt" drei -- "mal," der er "schlug." Der Sän -- ger
+  "merkt," wie Stolz ihn "schwellt," die Wan -- ge "glüht," das Au --
+  ge "strahlt;" "schnell," weil er "Erd'" und Him -- mel "pocht,"
+  "än" -- der er und "zähmt" die "Wut."
+}
 
 Violoncello =  \relative fis {
     fis1 | % 2

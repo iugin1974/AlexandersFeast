@@ -26,16 +26,17 @@ Voice =  \relative f' {
     r8 cis8 d8 e8 h4 r4 \bar "|."
     }
 
-Text =  \lyricmode {\set ignoreMelismata = ##t Am
-    kti -- nig -- li -- chen "Fest," als Per -- sis fiel durch Phi --
-    lipps tap -- "fern'n" "Sohn," saE hoch in stol -- zem Pomp der gtit
-    -- ter -- glei -- che Held auf sei -- nem furcht -- "bar'n" "Thron,"
-    der Feld -- herrn\skip1 Tmpprund um ihn "her," im Haa -- re Ro --
-    "sen," Myr -- then um den Schlaf "(der" Sie -- ger Haupt ver --
-    dient den "Kranz)," die hol -- de Tha -- ist ne -- ben "ihm," des
-    Auf -- gangs blu -- men -- rei -- che "Braut," wie He -- be "jung,"
-    wie He -- be "schtin."
-    }
+Text = \lyricmode {
+  \set ignoreMelismata = ##t
+  Am kö -- nig -- li -- chen "Fest," als Per -- sis fiel durch Phi --
+  lipps tap -- "fern'n" "Sohn," saß hoch in stol -- zem Pomp der göt --
+  ter -- glei -- che Held auf sei -- nem furcht -- "bar'n" "Thron,"
+  der Feld -- herrn\skip1 Trupp rund um ihn "her," im Haa -- re Ro --
+  "sen," Myr -- then um den Schlaf "(der" Sie -- ger Haupt ver --
+  dient den "Kranz)," die hol -- de Tha -- is ne -- ben "ihm," des
+  Auf -- gangs blu -- men -- rei -- che "Braut," wie He -- be "jung,"
+  wie He -- be "schön."
+}
 
 Violoncello =  \relative f {
     f1 ~ | % 2

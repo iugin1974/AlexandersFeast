@@ -22,13 +22,14 @@ Voice =  \relative b' {
     g2 r2 | % 12
     R1 \bar "|."
     }
-
-Text =  \lyricmode {\set ignoreMelismata = ##t Nun
-    fltiEt sein Trau -- er -- "ton," nun fltiEt sein Trau -- er -- ton
-    sanit Mit -- \skip1 leid in das "Herz," sanfi Mit -- leid in\skip1
-    chs "Herz," nun "fFo'Et" sein Trau -- er -- ton sanfi Mit -- leid in
-    chs "Herz," sanfi Mit -- \skip1 leid in\skip1 chs "Herz."
-    }
+    
+Text = \lyricmode {
+  \set ignoreMelismata = ##t
+  Nun flie -- ßt sein Trau -- er -- "ton," nun flie -- ßt sein Trau -- er -- ton
+  sanft Mit -- \skip1 leid in das "Herz," sanft Mit -- leid in\skip1
+  das "Herz," nun "fließt" sein Trau -- er -- ton sanft Mit -- leid in
+  das "Herz," sanft Mit -- \skip1 leid in\skip1 das "Herz."
+}
 
 Violoncello =  \relative g, {
     g1 ~ _\p | % 2

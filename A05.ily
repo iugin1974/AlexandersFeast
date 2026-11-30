@@ -17,11 +17,12 @@ Voice =  \relative a' {
     c4 r4 r2 \bar "|."
     }
 
-Text =  \lyricmode {\set ignoreMelismata = ##t Der
-    "S?in" -- ger rag her -- "vor," vom lau -- ten Chor um -- "ringt;"
-    er rtihrt sein Spiel mit ra -- scher "Hand." Ein wir -- beind Lied
-    durch -- wallt die Luft und Won -- ne schwellt die "Brust."
-    }
+Text = \lyricmode {
+  \set ignoreMelismata = ##t
+  Der "Sän" -- ger ragt her -- "vor," vom lau -- ten Chor um -- "ringt;"
+  er rührt sein Spiel mit ra -- scher "Hand." Ein wir -- belnd Lied
+  durch -- wallt die Luft und Won -- ne schwellt die "Brust."
+}
 
 Violoncello =  \relative fis {
     fis1 ~ | % 2

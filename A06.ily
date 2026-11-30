@@ -25,15 +25,16 @@ Voice =  \relative d'' {
     e4 r4 r2 \bar "|."
     }
 
-Text =  \lyricmode {\set ignoreMelismata = ##t Das
-    Lied be -- gann vom "Zeus," der sei -- nen "sel'" -- gen Sitz ver --
-    "lieE." "(So" "m?ich" -- tig ist der Lie -- be "Zug!)" Ein feu -- er
-    -- ro -- ter "Drach'" um -- htillt den "Gott;" er fithrt in lich --
-    ten Krei -- sen hin zur rei -- zen -- den O -- lym -- pi -- "a,"
-    sucht voll Be -- gier die Schwa -- nen -- brust und krtimmt sich um
-    den schlan -- ken Leib und pEigt ein Bild -- nis von sich "selbst,"
-    den zwei -- ten Herrn der "Welt."
-    }
+Text = \lyricmode {
+  \set ignoreMelismata = ##t
+  Das Lied be -- gann vom "Zeus," der sei -- nen "sel'" -- gen Sitz ver --
+  "ließ." "(So" mäch -- tig ist der Lie -- be "Zug!)" Ein feu -- er
+  -- ro -- ter "Drach'" um -- hüllt den "Gott;" er führt in lich --
+  ten Krei -- sen hin zur rei -- zen -- den O -- lym -- pi -- "a,"
+  sucht voll Be -- gier die Schwa -- nen -- brust und krümmt sich um
+  den schlan -- ken Leib und prägt ein Bild -- nis von sich "selbst,"
+  den zwei -- ten Herrn der "Welt."
+}
 
 Violoncello =  \relative g, {
     r8 g8 _\p g8 g8 g2 ~ | % 2
