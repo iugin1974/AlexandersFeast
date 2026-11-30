@@ -1,7 +1,6 @@
 \version "2.26.0"
 \language "deutsch"
 #(set-global-staff-size 19)
-\pointAndClickOff
 
 \paper {
   print-all-headers = ##f
@@ -40,6 +39,27 @@ scoreVoice = #(define-scheme-function () ()
         \new Staff << \clef "bass"
                       $(ly:parser-lookup 'Global)
                       $(ly:parser-lookup 'Violoncello) >>
+      >>
+    >>
+      \header { piece = $(ly:parser-lookup 'piece) }
+    }
+  #})
+
+scoreTwoCelli = #(define-scheme-function () ()
+  #{
+    \score {
+      <<
+        \new ChoirStaff <<
+        \new Staff << \clef "bass"
+                      $(ly:parser-lookup 'Global)
+                      $(ly:parser-lookup 'VioloncelloOne) >>
+        \new FiguredBass {
+          \override FiguredBass.BassFigure.font-size = #1.5
+          $(ly:parser-lookup 'Continuo)
+        }
+        \new Staff << \clef "bass"
+                      $(ly:parser-lookup 'Global)
+                      $(ly:parser-lookup 'VioloncelloTwo) >>
       >>
     >>
       \header { piece = $(ly:parser-lookup 'piece) }
@@ -96,6 +116,9 @@ sCsedici = \scoreCello
 
 \include "A17.ily"
 sCdiciassette = \scoreVoice
+
+\include "A18.ily"
+sCdiciotto = \scoreTwoCelli
 
 \include "A19.ily"
 sCdiciannove = \scoreCello
@@ -163,6 +186,7 @@ sCtrentaquattro = \scoreCello
 \bookpart { \sCquindici }
 \bookpart { \sCsedici }
 \bookpart { \sCdiciassette }
+\bookpart { \sCdiciotto }
 \bookpart { \sCdiciannove }
 \bookpart { \sCventi }
 \bookpart { \sCventuno }
