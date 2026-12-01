@@ -38,9 +38,9 @@ Violoncello =  \relative b, {
     a2 b2 | % 6
     d,2 g2 ~ | % 7
     g2 h,2 ~ | % 8
-    h2 e2 | % 9
+    h2 e2~ | % 9
     e2 f2 | \barNumberCheck #10
-    f1 \bar "|."
+    f2 f2 \bar "|."
     }
 
 Continuo = \figuremode {

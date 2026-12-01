@@ -10,7 +10,7 @@ piece = "Nr. 2b Recitativo accompagnato"
 Voice =  \relative d'' {
     r2 r4 r8 d8 ^\mp | % 2
     h8 h8 c8 d8 g,4 r4 | % 3
-    r8 h8 h8 cis8 d8 e8 f8 h,8 | % 4
+    r8 h8 h8 cis8 dis8 e8 f8 h,8 | % 4
     e4 r4 r8 e8 e8 h8 | % 5
     d8 r16 d16 d8 cis8 a4 r8 a8 | % 6
     a8 a8 a8 h8 cis8 r16 cis16 cis8 dis8 | % 7
@@ -21,7 +21,7 @@ Voice =  \relative d'' {
     e4 r4 r8 e,8 g8 h8 | % 12
     d8 d8 e8 h8 cis4 r4 | % 13
     r8 a8 a8 h8 cis8 cis8 d8 e8 | % 14
-    f4 r8 f8 f8 f8 gis8 a8 | % 15
+    f4 r8 fis8 fis8 fis8 gis8 a8 | % 15
     e4 r4 r2 \bar "|."
     }
 

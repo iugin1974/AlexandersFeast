@@ -9,6 +9,7 @@ Global = {
 piece = "Ouvertura"
 
 Violoncello =  \relative f, {
+  \override Slur.transparent = ##t
   \repeat volta 2 {
     f1 | % 2
     f'4. f8 d4 -! f4 -! | % 3
@@ -96,7 +97,9 @@ Violoncello =  \relative f, {
   r2 e4. ^\markup{ \bold {Adagio} } e8 | % 78
   f4 b,4 c4 c,4 | % 79
   f1 \bar "|."
-  \time 6/8  a'8 _\p ^\markup{ \bold {Andante} } g8 f8 e8 f8 f,8 | % 81
+  \time 6/8
+  \repeat volta 2 {
+    a'8 _\p ^\markup{ \bold {Andante} } g8 f8 e8 f8 f,8 | % 81
   b8 ( a8 ) a'8 g8 ( f8 c8 ) | % 82
   f,8 ( _\f f'8 e8 ) d4 ( c8 | % 83
   b8 g8 f8 ) c'8 ( e8 g8 ) | % 84
@@ -106,7 +109,7 @@ Violoncello =  \relative f, {
   d,8 ( a8 h8 c4 ) r8 | % 88
   f8 ( _\f c8 d8 e8 g8 c8 ) | % 89
   f,8 ( g8 ) g,8 c8 c'8 ( b8 )
-
+  }
   \repeat volta 2 {
     | \barNumberCheck #90
     a16 ( _\p b16 c8 a8 ) d8 d,8 r8 | % 91
@@ -141,7 +144,7 @@ Continuo = \figuremode {
   s2 <6>2 | % 4
   s1 | % 5
   s2. <6>4 | % 6
-  <5 4>2 <6>4 <_+>4 | % 7
+  <5 4>2 <6 _+>4 <_+>4 | % 7
   <6>2 <6!>2 | % 8
   <6>2 <6 _->2 | % 9
   <6>2 <6>2 | % 10
@@ -168,7 +171,7 @@ Continuo = \figuremode {
   <4 2>2 <6>2 | % 37
   <4 2>2 <6>2 | % 38
   s4 <6\\>4 <6>4 <6>4 | % 39
-  <_+>4 <4 2>4 <4>4 <_+>4 | % 40
+  <_+>4 <4 2>4 <6>4 <_+>4 | % 40
   <_+>1 | % 41
   s1 | % 42
   s8 <_+>4. s8 <6>4. | % 43
