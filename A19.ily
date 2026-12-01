@@ -9,6 +9,7 @@ Global = {
 piece = "Nr. 8 Aria"
 
 Violoncello =  \relative a, {
+  \override Slur.transparent = ##t
     a8 _\f a'8 gis8 e8 a4 r8 e'16 d16 | % 2
     c8 gis8 a8 h8 c8 a8 d,8 f8 \bar "||"
     e8\segno e16 d16 c8 a8 d8 d'8 h8 g8 | % 4
