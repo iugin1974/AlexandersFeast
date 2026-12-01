@@ -25,13 +25,19 @@ Text = \lyricmode {
 
 Violoncello =  \relative e {
     e1 | % 2
-    cis1 | % 3
-    c2 d2 ~ | % 4
+    cis1~ | % 3
+    cis2 d2 ~ | % 4
     \key c \major d2 gis,2 | % 5
     a1 | % 6
     d2 e4 a,4 \bar "|."
     }
 
 Continuo = \figuremode {
-  
+<6>1 | % 1
+<6>1 | % 2
+s1 | % 3
+s2 <6 5>2 | % 4
+s1 | % 5
+s2 <_+>4 <_+>4 | % 6
+
 }

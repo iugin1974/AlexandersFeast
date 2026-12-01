@@ -9,7 +9,7 @@ Global = {
 piece = "Nr 5a Recitativo"
 
 Voice =  \relative b' {
-    r2 r4 b4 ^\mp | % 2
+    r2 r4 b4 | % 2
     fis2 r8 fis8 fis8. g16 | % 3
     g4 r4 r2 | % 4
     r4 es'4 h8. h16 h8 c8 | % 5
@@ -22,13 +22,13 @@ Voice =  \relative b' {
     g2 r2 | % 12
     R1 \bar "|."
     }
-    
+
 Text = \lyricmode {
   \set ignoreMelismata = ##t
-  Nun flie -- ßt sein Trau -- er -- "ton," nun flie -- ßt sein Trau -- er -- ton
+  Nun fließt sein Trau -- er -- "ton," nun fließt sein Trau -- er -- ton
   sanft Mit -- \skip1 leid in das "Herz," sanft Mit -- leid in\skip1
   das "Herz," nun "fließt" sein Trau -- er -- ton sanft Mit -- leid in
-  das "Herz," sanft Mit -- \skip1 leid in\skip1 das "Herz."
+  das "Herz," sanft Mit -- \skip1 leid in __ \skip1 das "Herz."
 }
 
 Violoncello =  \relative g, {
@@ -47,5 +47,17 @@ Violoncello =  \relative g, {
     }
 
 Continuo = \figuremode {
-  
+  <_->1 | % 1
+<7+ 4 2>1 | % 2
+s1 | % 3
+<_->2 <7! 4 2>2 | % 4
+<_->2 <7 _->2 | % 5
+<_->2 <_->2 | % 6
+<6- 4>4 <_!>4 <_->2 | % 7
+<_->2 <7! 4 2>2 | % 8
+<_->2 <4+ 2>2 | % 9
+<6>4 <_->4 <4>4 <_+>4 | % 10
+s4 s4 <6 4>4 <3>4 | % 11
+<_->1 | % 12
+
 }
