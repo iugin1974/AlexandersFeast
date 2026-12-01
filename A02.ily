@@ -31,7 +31,7 @@ Text = \lyricmode {
   Am kö -- nig -- li -- chen "Fest," als Per -- sis fiel durch Phi --
   lipps tap -- "fern'n" "Sohn," saß hoch in stol -- zem Pomp der göt --
   ter -- glei -- che Held auf sei -- nem furcht -- "bar'n" "Thron,"
-  der Feld -- herrn\skip1 Trupp rund um ihn "her," im Haa -- re Ro --
+  der Feld -- herrn Trupp rund um ihn "her," im Haa -- re Ro --
   "sen," Myr -- then um den Schlaf "(der" Sie -- ger Haupt ver --
   dient den "Kranz)," die hol -- de Tha -- is ne -- ben "ihm," des
   Auf -- gangs blu -- men -- rei -- che "Braut," wie He -- be "jung,"
@@ -58,5 +58,19 @@ Violoncello =  \relative f {
     }
 
 Continuo = \figuremode {
-  
+s1*2 | % 2
+<6!>2 s2 | % 3
+s2 <6>2 | % 4
+s2 s2 | % 5
+<6 5>2 s2 | % 6
+s1*2 | % 8
+<4 2>1 | % 9
+<6>1 | % 10
+<6 5>2 <_+>2 | % 11
+<6>1 | % 12
+<_+>1 | % 13
+s2 <_+>2 | % 14
+s2 <_+>2 | % 15
+s2 <_+>4 <_+>4 | % 16
+
 }

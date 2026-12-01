@@ -10,6 +10,7 @@ Global = {
 piece = "Nr. 3 Arie"
 
 Violoncello =  \relative d {
+  \override Slur.transparent = ##t
     d8 _\f | % 2
     fis8 d8 g8 | % 3
     a8 e8 fis8 | % 4
@@ -18,7 +19,7 @@ Violoncello =  \relative d {
     fis8 ( d8 g8 ) | % 7
     a8 ( fis8 h8 ) | % 8
     e,8 ( cis'8 d8 ) | % 9
-    a4. | \barNumberCheck #10
+    a4. | % 10
     fis8 _\f d'8 g,8 | % 11
     a8 a,8 r8 | % 12
     fis'8 ( _\p d'8 h8 ) | % 13
@@ -28,7 +29,7 @@ Violoncello =  \relative d {
     h8 fis16 g16 a8 | % 17
     d,4 r8 | % 18
     d'8 _\p d,8 h'8 | % 19
-    cis8 cis,8 a'8 | \barNumberCheck #20
+    cis8 cis,8 a'8 | % 20
     h8 fis16 g16 a8 | % 21
     d,4 r8 | % 22
     R4. | % 23
@@ -38,7 +39,7 @@ Violoncello =  \relative d {
     fis8 d8 g8 | % 27
     a8 fis8 h8 | % 28
     g8 e8 d8 | % 29
-    a'8 cis8 a8 _\p | \barNumberCheck #30
+    a'8 cis8 a8 _\p | % 30
     fis8 ( d8 g8 ) | % 31
     a8 ( e8 fis8 ) | % 32
     cis8 ( a8 d8 ) | % 33
@@ -48,7 +49,7 @@ Violoncello =  \relative d {
     fis8 ( d8 g8 ) | % 37
     a8 ( e8 g8 ) | % 38
     fis8 ( e8 d8 ) | % 39
-    a'8 ( cis8 a8 ) | \barNumberCheck #40
+    a'8 ( cis8 a8 ) | % 40
     fis8 ( d8 h'8 ) | % 41
     a8 ( cis8 a8 ) | % 42
     d,8 _\p h'8 d,8 | % 43
@@ -58,7 +59,7 @@ Violoncello =  \relative d {
     cis8 a8 cis8 | % 47
     e8 gis8 e8 | % 48
     cis8 a8 cis8 | % 49
-    e8 gis8 e8 | \barNumberCheck #50
+    e8 gis8 e8 | % 50
     a8 a,8 a'8 | % 51
     gis8 cis8 cis,8 | % 52
     fis8 h8 h,8 | % 53
@@ -68,7 +69,7 @@ Violoncello =  \relative d {
     cis8 a8 d8 | % 57
     e8 gis8 e8 | % 58
     a8 cis8 d8 | % 59
-    e8 e,8 d8 | \barNumberCheck #60
+    e8 e,8 d8 | % 60
     cis8 cis'8 a8 | % 61
     d8 fis,8 a8 | % 62
     d8 d,8 h8 | % 63
@@ -78,7 +79,7 @@ Violoncello =  \relative d {
     a8 d8 h8 | % 67
     e8 h'8 cis8 | % 68
     a8 e'8 e,8 | % 69
-    a,8 cis8 e8 | \barNumberCheck #70
+    a,8 cis8 e8 | % 70
     a8 _\f a,8 fis'8 | % 71
     gis8 cis8 cis,8 | % 72
     fis8 fis'8 d8 | % 73
@@ -88,7 +89,7 @@ Violoncello =  \relative d {
     d8 e8 e,8 | % 77
     a8 cis8 a8 | % 78
     d,8 _\p e8 gis8 | % 79
-    a8 fis8 cis8 | \barNumberCheck #80
+    a8 fis8 cis8 | % 80
     d8 e8 e,8 | % 81
     a8 cis8 e8 | % 82
     a4 r8 | % 83
@@ -98,7 +99,7 @@ Violoncello =  \relative d {
     g8 _\p a8 a,8 | % 87
     d8 fis8 d8 | % 88
     g8 a8 a,8 | % 89
-    d8 fis8 a8 | \barNumberCheck #90
+    d8 fis8 a8 | % 90
     d4 r8 | % 91
     d8 a8 fis8 | % 92
     d8 fis8 d8 | % 93
@@ -108,7 +109,7 @@ Violoncello =  \relative d {
     g8 e8 a,8 | % 97
     h8 h'8 a8 | % 98
     g8 fis8 e8 | % 99
-    h'8 dis8 h8 | \barNumberCheck #100
+    h'8 dis8 h8 | % 100
     g8 e8 c'8 | % 101
     h8 dis8 h8 | % 102
     e8 g,8 e8 | % 103
@@ -118,7 +119,7 @@ Violoncello =  \relative d {
     d8 _\p d'8 h8 | % 107
     cis8 fis,8 a8 | % 108
     h8 e,8 g8 | % 109
-    a,8 a'8 g8 | \barNumberCheck #110
+    a,8 a'8 g8 | % 110
     fis4 r8 | % 111
     cis'8 a8 cis8 | % 112
     d4 r8 | % 113
@@ -128,7 +129,7 @@ Violoncello =  \relative d {
     g,8 a8 a,8 | % 117
     d8 fis8 d8 | % 118
     g8 _\f a8 cis8 | % 119
-    d8 d,8 e8 | \barNumberCheck #120
+    d8 d,8 e8 | % 120
     fis8 _\p g8 a8 | % 121
     d4 r8 | % 122
     d,8 h'8 h,8 | % 123
@@ -138,7 +139,7 @@ Violoncello =  \relative d {
     fis8 g8 e8 | % 127
     a16 ( d16 cis16 h16 a16 g16 ) | % 128
     fis8 g8 e8 | % 129
-    a16 ( d16 cis16 h16 a16 g16 | \barNumberCheck #130
+    a16 ( d16 cis16 h16 a16 g16 | % 130
     fis16 a16 g16 fis16 e16 d16 ) | % 131
     cis16 ( d16 cis16 h16 a16 g16 ) | % 132
     fis4 g8 | % 133
@@ -148,7 +149,7 @@ Violoncello =  \relative d {
     a8 ( -. a8 -. a8 ) -. | % 137
     a,4. ^\fermata | % 138
     d8 e4 | % 139
-    fis4. | \barNumberCheck #140
+    fis4. | % 140
     g8 a8 a,8 | % 141
     d4 d8 _\f | % 142
     fis8 d8 g8 | % 143
@@ -158,7 +159,7 @@ Violoncello =  \relative d {
     fis8 d8 g8 | % 147
     e8 a8 g8 | % 148
     fis8 e8 d8 | % 149
-    a'8 cis8 a8 | \barNumberCheck #150
+    a'8 cis8 a8 | % 150
     d8 cis8 h8 | % 151
     cis8 h8 a8 | % 152
     fis16 g16 a8 a,8 | % 153
@@ -166,5 +167,146 @@ Violoncello =  \relative d {
     }
 
 Continuo = \figuremode {
-  
+  s8 |
+ <6>4 <6>8 | % 1
+s8 <6>8 <6>8 | % 2
+<6>8 s8 s8 | % 3
+s8 s8 <4 2>8 | % 4
+<6>8 s8 <6>8 | % 5
+s8 s8 s8 | % 6
+<6>8 <6 5>8 s8 | % 7
+s8 s8 s8 | % 8
+<6>8 s8 s8 | % 9
+s8 s8 s8 | % 10
+s8 s8 <6+>8 | % 11
+s8 <6>8 s8 | % 12
+s8 s8 s8 | % 13
+<6>8 s8 s8 | % 14
+s8 <6>8 s8 | % 15
+s8 s8 s8 | % 16
+s8 s8 s8 | % 17
+<6>8 s8 s8 | % 18
+s8 <6>8 s8 | % 19
+s4.*2 | % 21
+s8 s8 <6>8 | % 22
+<6>8 <6>8 s8 | % 23
+s8 <6>8 s8 | % 24
+s8 s8 <6>8 | % 25
+s8 <6>8 s8 | % 26
+s8 <6>8 s8 | % 27
+s8 <6>8 s8 | % 28
+<6>8 s8 <6>8 | % 29
+s8 <6>8 <6>8 | % 30
+<6>8 s8 s8 | % 31
+s8 <6>8 s8 | % 32
+<6>8 s8 s8 | % 33
+s8 s8 <4 2>8 | % 34
+<6>8 s8 s8 | % 35
+s8 <6>8 s8 | % 36
+<6>8 <6>8 s8 | % 37
+s8 <6>8 s8 | % 38
+s8 s8 <6+>8 | % 39
+s8 <6>8 s8 | % 40
+s8 s8 <6>8 | % 41
+<7>8 s8 <6>8 | % 42
+<6+>8 s8 s8 | % 43
+<_+>8 s8 s8 | % 44
+<6>8 s8 s8 | % 45
+<_+>8 s8 s8 | % 46
+<6>8 s8 s8 | % 47
+s8 s8 s8 | % 48
+s8 s8 <6>8 | % 49
+<7>8 <7>8 s8 | % 50
+<7>8 <7>8 s8 | % 51
+<7 _+>8 <7 _+>8 s8 | % 52
+<7>8 <6>8 s8 | % 53
+<_+>8 s8 s8 | % 54
+<6>8 s8 <6>8 | % 55
+<_+>8 s8 s8 | % 56
+s8 s8 <6>8 | % 57
+<_+>8 s8 s8 | % 58
+<6>4. | % 59
+s4. | % 60
+s4. | % 61
+<_+>4. | % 62
+s4. | % 63
+<6>4. | % 64
+s4. | % 65
+<_+>8 <6+>8 <6>8 | % 66
+s8 <4>8 <3>8 | % 67
+s8 s8 <_+>8 | % 68
+s4. | % 69
+<6>4. | % 70
+s4. | % 71
+<_+>4. | % 72
+<6>8 s8 <6+>8 | % 73
+<6>8 s8 s8 | % 74
+s8 <6 4>8 s8 | % 75
+s8 s8 s8 | % 76
+s8 <6 4>8 <6>8 | % 77
+s8 s8 <6>8 | % 78
+<6 5>8 <6 4>8 s8 | % 79
+s4.*2 | % 81
+s4.*2 | % 83
+s8 <6>8 s8 | % 84
+s8 <6 4>8 s8 | % 85
+s8 <6>8 s8 | % 86
+s4.*7 | % 93
+<_+>4. | % 94
+<6>4. | % 95
+<_+>4. | % 96
+<6>8 <6+>8 s8 | % 97
+<_+>4. | % 98
+<6>8 s8 <6>8 | % 99
+<_+>4. | % 100
+s8 <6>8 s8 | % 101
+s8 <6>8 <6>8 | % 102
+<6 5>8 s8 <7 _+>8 | % 103
+s8 <6>8 s8 | % 104
+s8 <6>8 s8 | % 105
+<7>8 <7>8 s8 | % 106
+<7>8 <7>8 s8 | % 107
+s4. | % 108
+<6>4. | % 109
+<6>4. | % 110
+s4. | % 111
+<6>4. | % 112
+<7>4 <6>8 | % 113
+s4. | % 114
+<6>4. | % 115
+s8 <6>8 s8 | % 116
+s8 <6 4>8 <6>8 | % 117
+s4 <6>8 | % 118
+<6>4. | % 119
+s4. | % 120
+s8 <6>8 s8 | % 121
+s8 <6>8 s8 | % 122
+s8 <6>8 s8 | % 123
+s8 <6>8 s8 | % 124
+s4.*5 | % 129
+<6>4. | % 130
+s4. | % 131
+s8 s8 <4 2>8 | % 132
+<3>8 s8 s8 | % 133
+s8 s8 <6 4>8 | % 134
+<5>8 <6 4>8 s8 | % 135
+<7>4. | % 136
+s8 <6>4 | % 137
+<6>4. | % 138
+<6>8 <4>8 <3>8 | % 139
+s4. | % 140
+s8 s8 <6>8 | % 141
+s8 s8 s8 | % 142
+<6>8 <6>8 s8 | % 143
+s8 s8 s8 | % 144
+s8 s8 s8 | % 145
+<6>8 s8 s8 | % 146
+<6>8 s8 s8 | % 147
+s8 <6>8 s8 | % 148
+s8 s8 s8 | % 149
+<6>8 s8 s8 | % 150
+<6>8 <6 4>8 s8 | % 151
+s8 s8 s8 | % 152
+
+
 }

@@ -8,7 +8,7 @@ Global = {
 piece = "Nr. 4a Recitativo"
 
 Voice =  \relative f {
-    \clef "bass" r8 f8 f8 f8 b8 b8 b8 r16 d16 | % 2
+    \clef "treble_8" r8 f8 f8 f8 b8 b8 b8 r16 d16 | % 2
     d8 c8 es8 d8 b4 r8 b8 | % 3
     d8 d8 c8 b8 e8 r16 e16 e8 f8 | % 4
     c4 r4 r8 f,8 a8 b8 | % 5
@@ -44,5 +44,14 @@ Violoncello =  \relative b, {
     }
 
 Continuo = \figuremode {
-  
+  s1 | % 1
+s1 | % 2
+s2 <6!>2 | % 3
+<6>1 | % 4
+s1 | % 5
+<6->2 q2 | % 6
+s2 <6>2 | % 7
+s2 <6>2 | % 8
+s1*2 | % 10
+
 }

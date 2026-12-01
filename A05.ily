@@ -35,5 +35,12 @@ Violoncello =  \relative fis {
     }
 
 Continuo = \figuremode {
-  
+  <6>1 | % 1
+s1 | % 2
+s1 | % 3
+<4 2>2 <_+>2 | % 4
+s2 <6->2 | % 5
+<6>2 s2 | % 6
+s1 | % 7
+
 }

@@ -17,7 +17,7 @@ Voice =  \relative d'' {
     eis4 r8 gis,8 h4 r8 h8 | % 8
     h8 h8 h8 cis8 d4 r16 d16 cis16 d16 | % 9
     h8 h8 cis8 gis8 a4 r4 | \barNumberCheck #10
-    r8 cis8 h8 a8 d8 r16 d16 cis8 h8 | % 11
+    r8 cis8 h8 a8 dis8 r16 dis16 cis8 h8 | % 11
     e4 r4 r8 e,8 g8 h8 | % 12
     d8 d8 e8 h8 cis4 r4 | % 13
     r8 a8 a8 h8 cis8 cis8 d8 e8 | % 14
@@ -55,5 +55,20 @@ Violoncello =  \relative g, {
     }
 
 Continuo = \figuremode {
-  
+  s8 <_!>8 s2. | % 1
+s1 | % 2
+s2 <6+>2 | % 3
+<6>1 | % 4
+s2 <_+>2 | % 5
+s1 | % 6
+<6+>1 | % 7
+s2 <7\\>2 | % 8
+s2 <_!>2 | % 9
+s2 <7 _+>2 | % 10
+<6>1 | % 11
+s2 <_+>2 | % 12
+s1 | % 13
+<6 5>1 | % 14
+<_+>4 <_+>4 s2 | % 15
+
 }
