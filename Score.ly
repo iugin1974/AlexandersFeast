@@ -1,6 +1,7 @@
 \version "2.26.0"
 \language "deutsch"
 #(set-global-staff-size 19)
+\pointAndClickOff
 
 \paper {
   print-all-headers = ##f
