@@ -1,6 +1,6 @@
 Global = {
   \time 4/4
-  \key c \major
+  \key d \minor
   \accidentalStyle modern
   \compressEmptyMeasures
   \tempo "Largo"
