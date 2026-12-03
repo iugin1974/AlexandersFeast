@@ -1,3 +1,10 @@
+% sostituzioni chiavi
+% Tenor -> Bass
+% sed -i 's/"tenor"/"bass" %{%}/g' *.ily
+%
+% Bass -> Tenor
+% sed -i 's/"bass" %{%}/"tenor"/g' *.ily
+%
 \version "2.26.0"
 \language "deutsch"
 #(set-global-staff-size 19)
@@ -6,6 +13,7 @@
 \paper {
   print-all-headers = ##f
   system-system-spacing.padding = #10
+  output-filename = "Alexander-Continuo"
 }
 
 scoreCello = #(define-scheme-function () ()
@@ -168,7 +176,7 @@ sCventiquattro = \scoreVoice
 sCventicinque = \scoreCello
 
 \include "A26.ily"
-sCventisei = \scoreVoice
+sCventisei = \scoreTwoCelli
 
 \include "A27.ily"
 sCventisette = \scoreVoice
