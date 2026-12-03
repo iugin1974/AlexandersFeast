@@ -135,7 +135,7 @@ Violoncello =  \relative e {
   h4 e,4 h'4 h,4 | % 125
   e4 r8 e8 gis4 e4 | % 126
   h'4 r8 dis,8 e8 h8 cis8 dis8 | % 127
-  e4 r8 \clef "tenor" dis'8 e8 h8 cis8 d8 | % 128
+  e4 r8 \clef "tenor" dis'8 e8 h8 cis8 dis8 | % 128
   e4 \clef "bass" r8 gis,8 a8 e8 fis8 gis8 | % 129
   a4 r8 gis8 a8 e8 fis8 gis8 | \barNumberCheck #130
   a4 r8 ais8 h8 fis8 gis8 ais8 | % 131
@@ -169,9 +169,10 @@ Continuo = \figuremode {
   <7>2 <6+>4 | % 18
   s2 <6>4 | % 19
   <6 5>2. | % 20
-  s2. | % 21
-  s2. | % 22
-  s4 <6+>2 | % 23
+  \bassFigureExtendersOn
+  <"">2. | % 21
+  <"">4 q q \bassFigureExtendersOff | % 22
+  s4 <6>2 | % 23
   s2 <6>4 | % 24
   <6 5>2. | % 25
   s2. | % 26
@@ -186,7 +187,7 @@ Continuo = \figuremode {
   <6 5>2. | % 35
   s2 <6>4 | % 36
   <7>4 <6>4 s4 | % 37
-  <7>4 <6>4 s4  | % 38
+  <7>4 <6+>4 s4  | % 38
   s2 <6>4 | % 39
   <6 5>2. | % 40
   \bassFigureExtendersOn
@@ -222,7 +223,7 @@ Continuo = \figuremode {
   <6 5>2. | % 70
   s2. | % 71
   <6>2. | % 72
-  s2. | % 73
+  <7>2. | % 73
   <6+>2. | % 74
   s2 <6>2 | % 75
   s2 <6>2 | % 76
