@@ -10,10 +10,16 @@
 #(set-global-staff-size 19)
 \pointAndClickOff
 
+\layout {
+  \context {
+    \Score
+    \override SpacingSpanner.base-shortest-duration = #(ly:make-moment 1/16)
+  }
+}
+
 \paper {
   print-all-headers = ##f
   system-system-spacing.padding = #10
-  output-filename = "Alexander-Continuo"
 }
 
 scoreCello = #(define-scheme-function () ()
