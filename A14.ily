@@ -9,7 +9,7 @@ Global = {
 piece = "Nr. 5c Aria"
 
 Violoncello =  \relative es {
-  es4. _\p es,4. ~ | % 2
+  es4.^\markup{\italic{senza Cembalo}} _\p es,4. ~ | % 2
   es4. ~ es4. ~ | % 3
   es4. ~ es4. | % 4
   c4. ~ c4. ~ | % 5
@@ -42,6 +42,7 @@ Violoncello =  \relative es {
   d4. es4. | % 32
   d4 ^\markup{ \bold {Adagio} } d,8 g4. | % 33
   \bar"||"
+  \break
   \time 4/4  c8 ^\markup{ \bold {Largo} } c8 c8 c8 c8 c8 d8 es8 | % 34
   b8 g'8 e8 c8 f8 es8 d8 c8 | % 35
   b8 b8 b8 b8 es8 as8 b8 b,8 | % 36

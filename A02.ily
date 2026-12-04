@@ -21,7 +21,7 @@ Voice =  \relative f' {
   e8 r16 e16 f8 g8 d4 r4 | % 12
   r8 h8 h8 h8 e8 e8 r8 e16 h16 | % 13
   cis4 r4 r8 cis8 d8 e8 | % 14
-  a,8 a8 cis8 h8 g4 r4 | % 15
+  a,8 a8 cis8 h8 gis4 r4 | % 15
   r8 h8 a8 gis8 cis4 r4 | % 16
   r8 cis8 d8 e8 h4 r4 \bar "|."
 }

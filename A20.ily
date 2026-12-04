@@ -81,9 +81,9 @@ Violoncello =  \relative e {
   a8 a8 h8 h8 h8 h8 | % 71
   e2. | % 72
   dis2. | % 73
-  cis2. | % 74
+  \tempo "Adagio" cis2.~ | % 74
   cis2. \bar "||"
-  \time 4/4  h4 r8 h'8 gis4 e4 | % 76
+  \time 4/4  \tempo "Allegro" h4 r8 h'8 gis4 e4 | % 76
   h'4 r4 dis,4 h4 | % 77
   e4 r8 \clef "tenor" e'8 dis4 h4 | % 78
   fis'4 \clef "bass" r4 \clef "bass" ais,4 fis4 | % 79

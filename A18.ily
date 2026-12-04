@@ -39,8 +39,8 @@ VioloncelloOne =  \relative d, {
   d32 ) | % 21
   cis16. a32 h16. ( a32 ) h16. ( a32 ) g16. h32 a8 \clef "bass" e16. (
   d32 e16. d32 cis16. h32 ) | % 22
-  a4 r8 cis8 d8 g8 a8 a,8 | % 23
-  d,4 r8 \clef "tenor" d''16. e32 fis8 cis8 d8 a8 | % 24
+  a4 r8 \tempo "Adagio" cis8 d8 g8 a8 a,8 | % 23
+  d,4 r8\tempo "a tempo"  \clef "tenor" d''16.e32 fis8 cis8 d8 a8 | % 24
   h8 a8 r8 d16. cis32 h8 a16. g32 fis8 e16. d32 | % 25
   fis'8 ( e8 ) r8 a,16. ( g32 fis8 d'8 ~ d16. cis32 h16. a32 | % 26
   h8 g'8 ~ g16. fis32 e16. d32 e16. ) cis32 d16. g,32 fis8 e16. d32 | % 27

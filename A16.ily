@@ -39,7 +39,7 @@ Violoncello =  \relative es {
   g'4. \clef "tenor" g4 a8 | % 29
   b8 c8 d8 es8 d8 c8 | \barNumberCheck #30
   d8 es8 f8 b,4. | % 31
-  asas8 \clef "bass" c,8 d8 e8 f8 g8 | % 32
+  as8 \clef "bass" c,8 d8 e8 f8 g8 | % 32
   as8 b8 c8 des8 c8 b8 | % 33
   c4. f,4. ~ | % 34
   f8 es8 d8 es8 des8 c8 | % 35

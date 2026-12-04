@@ -11,7 +11,7 @@ Voice =  \relative c'' {
   r8 c8 ^\mp c8 g8 b4 r8 b8 | % 2
   b8 c8 des8 c8 as4 r8 as8 | % 3
   c8 c8 r4 c8 c8 c8 des8 | % 4
-  es4 r16 es16 es16 f16 fis8 r16 fis16 fis8 f8 | % 5
+  es4 r16 es16 es16 f16 ges8 r16 ges16 ges8 f8 | % 5
   des4 r4 r8 as8 as8 as8 | % 6
   a4 r4 r8 a8 a8 a16 b16 | % 7
   b4 r8 b8 c4 r4 | % 8
@@ -51,7 +51,7 @@ Continuo = \figuremode {
   <6>1 | % 6
   <_->4 s4 <6>4 <6>4 | % 7
   <6- 4>1 | % 8
-  <_!>4 <6>2. | % 9
-  s2 <_!>4 <_->4 | % 10
+  <_!>4 <6>4 <7>2 | % 9
+  <7\\>2 <_!>4 <_->4 | % 10
 
 }
